@@ -1,0 +1,4 @@
+python-docx
+tkinter
+docx2pdf
+lxml
