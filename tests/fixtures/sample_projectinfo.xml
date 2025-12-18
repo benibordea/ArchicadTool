@@ -1,0 +1,15 @@
+<Project>
+  <FixKeys>
+    <Item>
+      <DBKey>PROJECT_ID</DBKey>
+      <value>AC-123</value>
+    </Item>
+  </FixKeys>
+  <CustomKeys>
+    <Item>
+      <DBKey>CUSTOM_VAL</DBKey>
+      <value>42</value>
+    </Item>
+  </CustomKeys>
+  <PROJECT_NAME>Sample Project</PROJECT_NAME>
+</Project>
